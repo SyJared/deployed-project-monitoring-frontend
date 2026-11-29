@@ -4,6 +4,7 @@ import { GetProjectsByUserId } from '../../../api/projects.js'
 import DowntimeHistory from './DowntimeHistory.jsx'
 import DeploymentHistory from './DeploymentHistory.jsx'
 import HealthCheck from './HealthCheck.jsx'
+import GitHubConnection from '../../github/githubConnection.jsx'
 import HeartbeatStatus from './heartbeatStatus.jsx'
 import OngoingDowntime from './OngoingDowntime.jsx'
 import Uptime from '../uptime.jsx'
@@ -135,6 +136,10 @@ function InsideProject() {
             <div className="project-detail-grid">
               <HeartbeatStatus key={project.id} projectId={project.id} />
               <OngoingDowntime projectId={project.id} />
+            </div>
+            <h2 className="project-detail-section-label">SOURCE</h2>
+            <div className="project-detail-grid">
+              <GitHubConnection key={project.id} projectId={project.id} />
             </div>
             <h2 className="project-detail-section-label">ACTIVITY</h2>
             <div className="project-detail-grid">

@@ -1,0 +1,65 @@
+.github-form { margin: 0; }
+.github-form label { display: block; margin-bottom: 6px; color: #34443b; font-size: 12px; font-weight: 600; }
+.github-form-row { display: flex; gap: 8px; }
+
+.github-form-row input {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 38px;
+  box-sizing: border-box;
+  padding: 0 11px;
+  border: 1px solid #dce3de;
+  border-radius: 7px;
+  outline: none;
+  background: #fff;
+  color: #26372d;
+  font: inherit;
+  font-size: 12px;
+}
+
+.github-form-row input:focus { border-color: #518465; box-shadow: 0 0 0 3px rgb(81 132 101 / 13%); }
+.github-form-row input[aria-invalid='true'] { border-color: #b5463b; }
+.github-form-row input:disabled { background: #f5f7f6; }
+
+.github-primary-button,
+.github-secondary-button,
+.github-danger-button {
+  height: 38px;
+  box-sizing: border-box;
+  padding: 0 14px;
+  border-radius: 7px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.github-primary-button { border: 0; background: #315f43; color: #fff; }
+.github-primary-button:hover:not(:disabled) { background: #284f38; }
+.github-secondary-button { border: 1px solid #315f43; background: #fff; color: #315f43; }
+.github-secondary-button:hover:not(:disabled) { background: #eef4f0; }
+.github-danger-button { border: 0; background: #b5463b; color: #fff; }
+.github-danger-button:hover:not(:disabled) { background: #983a31; }
+
+.github-primary-button:disabled,
+.github-secondary-button:disabled,
+.github-danger-button:disabled { opacity: 0.6; cursor: progress; }
+
+.github-primary-button:focus-visible,
+.github-secondary-button:focus-visible,
+.github-danger-button:focus-visible,
+.github-repo-link:focus-visible { outline: 2px solid #518465; outline-offset: 2px; }
+
+.github-help { margin: 7px 0 0; color: #839088; font-size: 11px; }
+.github-message { margin: 9px 0 0; font-size: 12px; }
+.github-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; }
+.github-confirm-text { color: #5c3f00; font-size: 12px; font-weight: 600; }
+.github-repo-link { color: #287044; text-decoration: none; }
+.github-repo-link:hover { text-decoration: underline; }
+.github-status { min-height: 1.4em; margin: 10px 0 0; color: #287044; font-size: 12px; }
+
+@media (max-width: 420px) {
+  .github-form-row { flex-direction: column; }
+  .github-primary-button { width: 100%; }
+}
